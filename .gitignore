@@ -1,0 +1,6 @@
+cache/
+figures/
+results/
+__pycache__/
+.ipynb_checkpoints/
+.dtd_embeddings.npz
